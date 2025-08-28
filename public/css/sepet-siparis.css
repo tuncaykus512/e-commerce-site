@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #222;
+  margin-top: 40px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+ul li {
+  background-color: #fff;
+  padding: 15px 20px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  font-size: 16px;
+}
+
+form {
+  text-align: center;
+  margin-top: 20px;
+}
+
+button {
+  background-color: #3c8dbc;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #337ab7;
+}
+
+hr {
+  margin: 60px auto;
+  border: none;
+  height: 1px;
+  background-color: #ddd;
+  width: 80%;
+}
+
+p {
+  text-align: center;
+  font-size: 15px;
+  color: #666;
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  display: inline-block;
+  margin-left: 10px;
+  text-transform: capitalize;
+}
+
+.badge.beklemede {
+  background-color: #f0ad4e;
+  color: white;
+}
+
+.badge.kargolandı {
+  background-color: #5bc0de;
+  color: white;
+}
+
+.badge.teslim {
+  background-color: #5cb85c;
+  color: white;
+}
+

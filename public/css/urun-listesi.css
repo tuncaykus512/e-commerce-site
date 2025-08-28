@@ -1,0 +1,31 @@
+@import url('./urun-ekle.css'); 
+
+.table-wrapper {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #f9f9f9;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+thead tr {
+  background: #1510ac;
+  color: #fff;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+tbody tr:nth-child(even) { background: #f1f1f1; }
+
+img { border-radius: 4px; }

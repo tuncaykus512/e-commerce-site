@@ -1,0 +1,67 @@
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url('../img/admin/admin.jpg') no-repeat center center/cover;
+}
+
+.admin-container {
+  min-height: calc(100vh - 70px); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.admin-box {
+  background: rgba(0, 0, 0, 0.85);
+  color: #fff;
+  padding: 30px 40px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 420px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.6);
+  text-align: center;
+}
+
+.admin-box h1 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.admin-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.admin-box li {
+  margin-bottom: 12px;
+}
+
+.admin-box a {
+  display: block;
+  padding: 10px;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 6px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.admin-box a:hover {
+  background: #4a90e2;
+  color: #fff;
+}
+
+.topbar {
+  background: transparent !important;  
+}
+
+
+.topbar a {
+  text-shadow: 0 0 4px rgba(0,0,0,0.6);
+}

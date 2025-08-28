@@ -1,0 +1,234 @@
+:root {
+  --bg-light: #f8f9fa;
+  --bg-card: #ffffff;
+  --border-light: #e0e0e0;
+  --primary: #007bff;
+  --primary-dark: #0056b3;
+  --text-main: #333;
+  --text-sub: #555;
+  --radius: 12px;
+  --shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  --transition: 0.3s ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg-light);
+  color: var(--text-main);
+  line-height: 1.5;
+}
+
+main {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+
+.profil-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.profil-menu {
+  width: 250px;
+  border-right: 2px solid var(--border-light);
+  padding-right: 15px;
+}
+
+.profil-menu h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.profil-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.profil-menu li + li {
+  margin-top: 10px;
+}
+
+.profil-menu a {
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 500;
+  transition: color var(--transition);
+}
+
+.profil-menu a:hover,
+.profil-menu a:focus {
+  color: var(--primary);
+}
+
+.profil-section {
+  flex: 1;
+  padding: 10px 20px;
+}
+
+.profil-section h2 {
+  margin-top: 0;
+}
+
+.profil-section p {
+  margin-bottom: 10px;
+  color: var(--text-sub);
+  font-size: 15px;
+}
+
+
+input[type="text"],
+input[type="password"],
+textarea,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 22px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color var(--transition);
+}
+
+button:hover {
+  background: var(--primary-dark);
+}
+
+
+ul li {
+  font-size: 14px;
+  color: var(--text-main);
+}
+
+
+@media (max-width: 768px) {
+  .profil-container {
+    flex-direction: column;
+  }
+
+  .profil-menu {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 10px;
+  }
+}
+
+
+.profil {
+  width: 100%;
+  height: calc(100vh - 50px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profil form {
+  background: rgba(0, 0, 0, 0.06);    
+  display: flex;
+  height: 450px;
+  width: 90%;
+  max-width: 1000px;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.15);  
+}
+
+.profil form .text {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 90%;
+}
+
+.profil form .text input,
+.profil form .text textarea {
+  width: 90%;
+  outline: none;
+  border: none;
+  border-radius: 10px;
+}
+
+
+.profil form .text input {
+  height: 40px;
+  padding-left: 10px;
+  font-size: 1.05rem;
+}
+
+.profil form .text input:first-child {
+  font-family: 'Pacifico', cursive;
+}
+
+.profil form .text input:last-child {
+  font-family: 'Dancing Script', cursive;
+  font-weight: 700;
+}
+
+
+.profil form .text textarea {
+  height: 180px;
+  padding: 10px 0 0 10px;
+  font-family: 'Arvo', serif;
+  font-size: 1rem;
+}
+
+
+.profil form .button {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 10%;
+}
+
+.profil form .button button,
+.profil form .button label {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  outline: none;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: transform var(--transition);
+}
+
+.profil form .button button {
+  background: lightgreen;
+}
+
+.profil form .button label {
+  background: rgb(255, 231, 159);
+}
+
+.profil form .button button:hover,
+.profil form .button label:hover {
+  transform: scale(1.05);
+}

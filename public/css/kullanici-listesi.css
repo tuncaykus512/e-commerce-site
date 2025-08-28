@@ -1,0 +1,18 @@
+@import url('./urun-ekle.css'); 
+@import url('./urun-listesi.css');
+.sil {
+  color: #e63946;            
+  font-weight: bold;
+  text-decoration: none;
+  padding: 6px 12px;
+  border: 1px solid #e63946;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  display: inline-block;
+  background-color: white;
+}
+
+.sil:hover {
+  background-color: #e63946;
+  color: white;
+}
